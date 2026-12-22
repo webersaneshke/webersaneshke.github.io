@@ -1,0 +1,931 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>nba在线直播免费观看_高清无插件观赛_赛程回放与战术解析</title>
+<meta name="description" content="nba在线直播免费观看聚合每日NBA赛程、高清直播入口、比赛回放与战术解析，帮助球迷快速找到免费观看NBA的可靠方式。">
+<meta name="keywords" content="nba在线直播免费观看,NBA赛程,高清直播,体育观赛,篮球">
+<link rel="canonical" href="https://www.hoopcast.example/">
+<meta property="og:title" content="nba在线直播免费观看 - 高清观赛与赛程解析">
+<meta property="og:description" content="每日NBA赛程、直播入口、回放精选与战术看点，一篇读懂如何免费观看NBA直播。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f4c81;
+  --brand-2:#e8452c;
+  --brand-soft:#e8f1f8;
+  --ink:#16212e;
+  --ink-2:#3c4a5a;
+  --muted:#6b7a8c;
+  --line:#d8e2ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(15,76,129,.10);
+  --shadow-hover:0 14px 36px rgba(15,76,129,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:1rem;line-height:1.8;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+button{font-family:inherit;}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--brand);color:#fff;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.93);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;
+  color:var(--brand);letter-spacing:.5px;flex:0 0 auto;
+}
+.logo .ball{
+  width:2rem;height:2rem;border-radius:50%;flex:0 0 auto;
+  background:radial-gradient(circle at 32% 30%,#ff8a5c,var(--brand-2) 68%);
+  position:relative;box-shadow:inset 0 0 0 2px rgba(255,255,255,.6);
+}
+.logo .ball::before,.logo .ball::after{
+  content:"";position:absolute;inset:0;border-radius:50%;
+  border:1.5px solid rgba(255,255,255,.75);
+}
+.logo .ball::before{border-left-color:transparent;border-right-color:transparent;transform:rotate(24deg);}
+.logo .ball::after{border-top-color:transparent;border-bottom-color:transparent;transform:rotate(-24deg);}
+.main-nav{margin-left:auto;}
+.nav-list{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-size:.93rem;font-weight:600;transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none;}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.42rem .7rem;font-size:1.1rem;color:var(--brand);cursor:pointer;
+}
+.header-cta{
+  background:var(--brand);color:#fff;padding:.5rem 1rem;border-radius:999px;
+  font-size:.9rem;font-weight:700;flex:0 0 auto;transition:background .2s,transform .2s;
+}
+.header-cta:hover{background:#0b3a63;text-decoration:none;transform:translateY(-1px);}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#08213a 0%,var(--brand) 55%,#1a6fa8 100%);
+  padding:4.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:42vw;height:42vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,69,44,.5),transparent 62%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,4.1vw,2.7rem);line-height:1.3;margin:0 0 1rem;font-weight:800;}
+.hero h1 span{color:#ffc46b;}
+.hero p.lead{font-size:1.02rem;color:#dce9f5;margin:0 0 1.6rem;max-width:36rem;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.7rem;}
+.hero-tags span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+  border-radius:999px;padding:.28rem .8rem;font-size:.83rem;color:#eaf3fb;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:none;cursor:pointer;
+  border-radius:999px;padding:.72rem 1.5rem;font-size:.95rem;font-weight:700;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand-2);color:#fff;box-shadow:0 8px 22px rgba(232,69,44,.36);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(232,69,44,.5);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px);}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.18);}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffc46b;line-height:1.2;}
+.hero-stats div span{font-size:.82rem;color:#c9dcec;}
+
+/* live panel */
+.live-panel{
+  background:rgba(255,255,255,.96);color:var(--ink);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:0 20px 48px rgba(4,20,38,.35);
+}
+.live-panel h2{font-size:1rem;margin:0 0 .8rem;color:var(--brand);display:flex;align-items:center;gap:.5rem;}
+.dot-live{width:.6rem;height:.6rem;border-radius:50%;background:var(--brand-2);animation:pulse 1.6s infinite;}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(232,69,44,.6);}70%{box-shadow:0 0 0 .6rem rgba(232,69,44,0);}100%{box-shadow:0 0 0 0 rgba(232,69,44,0);}}
+.match{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.62rem 0;border-bottom:1px dashed var(--line);font-size:.92rem;}
+.match:last-child{border-bottom:none;}
+.match .teams{font-weight:700;color:var(--ink);}
+.match .time{color:var(--muted);font-size:.8rem;font-weight:500;}
+.match .state{
+  font-size:.76rem;font-weight:700;padding:.14rem .55rem;border-radius:999px;flex:0 0 auto;
+}
+.state.on{background:#ffe8e3;color:#b9351f;}
+.state.soon{background:var(--brand-soft);color:var(--brand);}
+.state.rep{background:#eef2f6;color:var(--ink-2);}
+
+/* ---------- sections ---------- */
+section{padding:3.4rem 0;}
+.sec-head{text-align:center;max-width:46rem;margin:0 auto 2.2rem;}
+.sec-head h2{font-size:clamp(1.3rem,2.7vw,1.85rem);margin:0 0 .6rem;font-weight:800;color:var(--ink);}
+.sec-head h2 em{font-style:normal;color:var(--brand-2);}
+.sec-head p{color:var(--muted);font-size:.96rem;margin:0;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--brand);background:var(--brand-soft);padding:.2rem .8rem;border-radius:999px;margin-bottom:.8rem;
+}
+
+/* cards grid */
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b8d2e8;}
+.card h3{font-size:1.05rem;margin:.55rem 0 .5rem;color:var(--ink);}
+.card p{font-size:.9rem;color:var(--ink-2);margin:0 0 .6rem;}
+.badge{
+  display:inline-block;font-size:.74rem;font-weight:800;color:var(--brand);
+  background:var(--brand-soft);padding:.16rem .6rem;border-radius:8px;
+}
+.card-media{border-radius:12px;overflow:hidden;margin-bottom:.9rem;background:#e9f0f7;}
+.card-media img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-bottom:1.8rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;
+  border-radius:999px;padding:.42rem 1.05rem;font-size:.88rem;font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active,.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(15,76,129,.28);}
+
+/* schedule table */
+.schedule-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;box-shadow:var(--shadow);}
+table.schedule{width:100%;border-collapse:collapse;min-width:640px;font-size:.92rem;}
+table.schedule caption{caption-side:top;text-align:left;padding:1rem 1.2rem .3rem;font-weight:800;color:var(--brand);}
+table.schedule th,table.schedule td{padding:.85rem 1.1rem;text-align:left;border-bottom:1px solid var(--line);}
+table.schedule th{background:#eef4fa;color:var(--brand);font-size:.84rem;letter-spacing:.4px;}
+table.schedule tbody tr{transition:background .2s;}
+table.schedule tbody tr:hover{background:#f3f8fd;}
+table.schedule tbody tr:last-child td{border-bottom:none;}
+.tag-live{color:var(--brand-2);font-weight:800;}
+
+/* article list */
+.articles{display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;}
+.article-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;margin-bottom:1rem;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s;
+}
+.article-item:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover);}
+.article-item h3{margin:.3rem 0 .45rem;font-size:1.06rem;}
+.article-item h3 a{color:var(--ink);}
+.article-item h3 a:hover{color:var(--brand);}
+.article-meta{font-size:.8rem;color:var(--muted);display:flex;gap:.9rem;flex-wrap:wrap;margin-bottom:.4rem;}
+.article-item p{font-size:.9rem;color:var(--ink-2);margin:0 0 .8rem;}
+.article-actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;
+  border-radius:999px;padding:.3rem .8rem;font-size:.8rem;font-weight:600;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft);}
+.mini-btn.liked{background:#ffe8e3;border-color:#f0b7aa;color:#b9351f;}
+.mini-btn.saved{background:#e7f6ee;border-color:#a9dcc2;color:#1c7a4d;}
+
+.sidebar{display:flex;flex-direction:column;gap:1.1rem;}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.25rem;box-shadow:var(--shadow);}
+.panel h3{font-size:1rem;margin:0 0 .7rem;color:var(--brand);}
+.panel ol,.panel ul{margin:0;padding-left:1.15rem;font-size:.89rem;color:var(--ink-2);}
+.panel li{margin-bottom:.55rem;}
+.panel li:last-child{margin-bottom:0;}
+
+/* FAQ */
+.faq{max-width:820px;margin-inline:auto;display:flex;flex-direction:column;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .arrow{transition:transform .28s;color:var(--brand);font-size:.85rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.15rem;}
+.faq-item.open .faq-a{max-height:24rem;padding-bottom:1.05rem;}
+.faq-a p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* guide steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  position:relative;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-.85rem;left:1.1rem;width:2rem;height:2rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;display:grid;place-items:center;font-size:.92rem;
+  box-shadow:0 6px 14px rgba(15,76,129,.35);
+}
+.step h3{margin:.9rem 0 .4rem;font-size:1rem;}
+.step p{margin:0;font-size:.88rem;color:var(--ink-2);}
+
+/* news strip */
+.news-strip{background:linear-gradient(100deg,#0b3a63,#155b91);color:#fff;border-radius:20px;padding:2.2rem 2rem;box-shadow:0 18px 40px rgba(11,58,99,.32);}
+.news-strip h2{margin:0 0 .6rem;font-size:1.5rem;}
+.news-strip p{color:#d5e6f4;margin:0 0 1.4rem;font-size:.95rem;max-width:42rem;}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;}
+.news-item{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:1rem;transition:background .2s,transform .2s;}
+.news-item:hover{background:rgba(255,255,255,.2);transform:translateY(-3px);}
+.news-item strong{display:block;font-size:.94rem;margin-bottom:.3rem;color:#ffd08a;}
+.news-item span{font-size:.84rem;color:#dce9f5;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#16212e;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:99;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 26px rgba(15,76,129,.4);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:#0b3a63;}
+
+/* footer */
+.site-footer{background:#0d1c2b;color:#b9c9d8;padding:3rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:2rem;}
+.footer-grid h3{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+.footer-grid p{font-size:.87rem;line-height:1.85;margin:0 0 .8rem;}
+.footer-grid ul{list-style:none;margin:0;padding:0;font-size:.87rem;}
+.footer-grid li{margin-bottom:.5rem;}
+.footer-grid a{color:#b9c9d8;}
+.footer-grid a:hover{color:#ffc46b;text-decoration:none;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa3b6;
+}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .articles{grid-template-columns:1fr;}
+  .news-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 28px rgba(15,76,129,.14);display:none;
+  }
+  .main-nav.open{display:block;}
+  .nav-list{flex-direction:column;padding:.6rem 1rem 1rem;}
+  .nav-list a{padding:.7rem .6rem;border-bottom:1px solid #eef3f8;}
+  .header-cta{display:none;}
+  section{padding:2.6rem 0;}
+  .hero{padding:3rem 0 2.6rem;}
+  .grid-3,.grid-4{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .news-strip{padding:1.6rem 1.2rem;}
+  .footer-grid{grid-template-columns:1fr;gap:1.5rem;}
+  .hero-stats{gap:1.2rem;}
+  .to-top{right:1rem;bottom:1rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="nba在线直播免费观看 首页">
+      <span class="ball" aria-hidden="true"></span>
+      <span>nba在线直播免费观看</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#live">今日直播</a></li>
+        <li><a href="#guide">观赛指南</a></li>
+        <li><a href="#schedule">赛程表</a></li>
+        <li><a href="#insights">战术解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#live">查看直播入口</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="hero-tags">
+          <span>每日赛程</span><span>高清线路</span><span>赛后回放</span><span>战术板</span>
+        </div>
+        <h1 id="heroTitle">nba在线直播免费观看，把每个关键回合<span>留在眼前</span></h1>
+        <p class="lead">
+          想找稳定的 nba在线直播免费观看 渠道，先要弄清赛程时间、信号来源与设备适配。
+          这里把每日焦点战、直播入口状态、回放片段与球评整理成一份可操作的观赛清单，
+          让球迷在开赛前十分钟就能找到清晰、流畅、不折腾的观看方式。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#schedule">查看今日赛程表</a>
+          <a class="btn btn-ghost" href="#guide">免费观赛四步法</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>82</strong><span>常规赛场次/队</span></div>
+          <div><strong>30</strong><span>支球队覆盖</span></div>
+          <div><strong>7×24</strong><span>赛程更新频率</span></div>
+          <div><strong>1080P</strong><span>高清线路建议</span></div>
+        </div>
+      </div>
+
+      <aside class="live-panel" id="live" aria-labelledby="liveTitle">
+        <h2 id="liveTitle"><span class="dot-live" aria-hidden="true"></span>今日直播信号状态</h2>
+        <div class="match">
+          <div>
+            <div class="teams">东部焦点战 · 19:30</div>
+            <div class="time">赛前热身已开始，线路已就绪</div>
+          </div>
+          <span class="state on">直播中</span>
+        </div>
+        <div class="match">
+          <div>
+            <div class="teams">西部强强对话 · 20:00</div>
+            <div class="time">距离开球 30 分钟</div>
+          </div>
+          <span class="state soon">即将开始</span>
+        </div>
+        <div class="match">
+          <div>
+            <div class="teams">东岸客场连战 · 21:30</div>
+            <div class="time">建议提前测试带宽</div>
+          </div>
+          <span class="state soon">即将开始</span>
+        </div>
+        <div class="match">
+          <div>
+            <div class="teams">昨夜焦点战集锦</div>
+            <div class="time">末节 12 分钟完整回放</div>
+          </div>
+          <span class="state rep">可回看</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section aria-labelledby="whyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观赛体验</span>
+        <h2 id="whyTitle">为什么 <em>nba在线直播免费观看</em> 需要一套方法</h2>
+        <p>免费资源并不等于随便点开就能看。信号质量、时间差、设备与网络环境，都会直接影响一场比赛能不能看完整。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="badge">时间对齐</span>
+          <h3>赛程换算比找链接更重要</h3>
+          <p>NBA 比赛多按美东时间排布，转成北京时间常常落在早上七点到上午十一点之间。先把当天赛程换算清楚，再去寻找 nba在线直播免费观看 的入口，才不会错过跳球。</p>
+        </article>
+        <article class="card">
+          <span class="badge">信号稳定</span>
+          <h3>多线路备份是关键习惯</h3>
+          <p>单一线路在高峰期容易卡顿。建议在开赛前同时准备好两到三条高清线路，一条主看、一条备用，切换时间控制在十秒内，观赛体验会稳定很多。</p>
+        </article>
+        <article class="card">
+          <span class="badge">设备适配</span>
+          <h3>投屏与大屏观赛方案</h3>
+          <p>手机端适合快速查看比分和短回放，电视端更适合完整观赛。把浏览器与投屏工具提前调好，再进入 nba在线直播免费观看 的页面，可以避免中途退出重连。</p>
+        </article>
+        <article class="card">
+          <span class="badge">画质取舍</span>
+          <h3>流畅优先于分辨率</h3>
+          <p>在带宽有限的场景下，720P 稳定播放往往优于频繁缓冲的 1080P。判断标准很简单：观察一次进攻回合是否出现两次以上卡顿，出现就立即降档。</p>
+        </article>
+        <article class="card">
+          <span class="badge">数据辅助</span>
+          <h3>边看边读技术统计</h3>
+          <p>得分、篮板、助攻之外，回合数、三分出手占比与失误率更能解释比赛走向。看直播时打开技术统计页面，会让观赛从“看热闹”变成“看门道”。</p>
+        </article>
+        <article class="card">
+          <span class="badge">赛后补看</span>
+          <h3>回放要抓关键节点</h3>
+          <p>无法守全程的球迷，可以优先看末节六分钟、半场结束前两分钟和加时赛。这三个时间段通常浓缩了整场比赛的战术变化与临场调整。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">实战流程</span>
+        <h2 id="guideTitle">免费观看 NBA 直播的四步法</h2>
+        <p>从确认赛程到进入比赛画面，每一步都有明确的检查点，减少临时找资源的慌乱。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>确认当天赛程</h3>
+          <p>打开赛程表，核对比赛时间、主客场与对阵双方，优先标记出自己关注的三场比赛，避免同一时段重复打开多个页面。</p>
+        </article>
+        <article class="step">
+          <h3>测试网络与线路</h3>
+          <p>开赛前十五分钟测试线路，观察画面能否连续播放三十秒不缓冲，同时准备一条备用线路，并确认声音与画面同步。</p>
+        </article>
+        <article class="step">
+          <h3>调整画质与播放器</h3>
+          <p>默认选择自适应清晰度，遇到卡顿手动降到 720P；关闭后台下载与自动更新，减少带宽占用，保证直播画面稳定。</p>
+        </article>
+        <article class="step">
+          <h3>记录关键回合</h3>
+          <p>用比赛时间戳记下重要回合，赛后配合回放与技术统计复盘，这样一次观赛能留下双倍收获，也更容易坚持看完整个赛季。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">赛程速览</span>
+        <h2 id="scheduleTitle">本周焦点赛程与直播状态</h2>
+        <p>表格中的时间均为北京时间，状态标签会随比赛进程变化，建议收藏本页以便随时查看。</p>
+      </div>
+
+      <div class="schedule-wrap">
+        <table class="schedule">
+          <caption>焦点对阵 · 2026年12月第1周</caption>
+          <thead>
+            <tr>
+              <th scope="col">日期</th>
+              <th scope="col">对阵</th>
+              <th scope="col">时间</th>
+              <th scope="col">看点</th>
+              <th scope="col">状态</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>12月3日</td>
+              <td>东部领头羊 vs 中部劲旅</td>
+              <td>19:30</td>
+              <td>内线对抗与外线轮转</td>
+              <td class="tag-live">直播中</td>
+            </tr>
+            <tr>
+              <td>12月3日</td>
+              <td>西部双雄对话</td>
+              <td>20:00</td>
+              <td>挡拆后的换防选择</td>
+              <td>即将开始</td>
+            </tr>
+            <tr>
+              <td>12月4日</td>
+              <td>东岸客场连战第二场</td>
+              <td>08:30</td>
+              <td>背靠背体能分配</td>
+              <td>预告</td>
+            </tr>
+            <tr>
+              <td>12月5日</td>
+              <td>年轻阵容 vs 经验老将</td>
+              <td>09:00</td>
+              <td>节奏控制与失误率</td>
+              <td>预告</td>
+            </tr>
+            <tr>
+              <td>12月6日</td>
+              <td>同区德比战</td>
+              <td>10:30</td>
+              <td>关键球处理与罚球</td>
+              <td>预告</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="insights" aria-labelledby="insightsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">内容精选</span>
+        <h2 id="insightsTitle">赛前解读与观赛记录</h2>
+        <p>按主题筛选，快速找到你关心的赛前分析、球员动态与观赛技巧。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="内容主题筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="analysis" aria-pressed="false">赛前分析</button>
+        <button class="chip" data-filter="player" aria-pressed="false">球员动态</button>
+        <button class="chip" data-filter="tips" aria-pressed="false">观赛技巧</button>
+        <button class="chip" data-filter="review" aria-pressed="false">赛后复盘</button>
+      </div>
+
+      <div class="articles">
+        <div class="articles-main" id="articleList">
+
+          <article class="article-item" data-cat="analysis">
+            <div class="article-meta"><span>赛前分析</span><span>2026-12-03</span><span>阅读 6 分钟</span></div>
+            <h3><a href="#insights">东部焦点战前瞻：内线绞杀决定比赛走向</a></h3>
+            <p>两支球队的近十场数据都指向同一件事——谁能控制禁区篮板，谁就能拿到更多二次进攻机会。主队场均进攻篮板高出对手两个，但客队的转换速度更快，这场比赛的胜负很可能在第三节的轮换阶段被拉开。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="128">👍 赞 128</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn share-btn" data-link="https://www.hoopcast.example/#insights">复制链接</button>
+            </div>
+          </article>
+
+          <article class="article-item" data-cat="tips">
+            <div class="article-meta"><span>观赛技巧</span><span>2026-12-02</span><span>阅读 4 分钟</span></div>
+            <h3><a href="#guide">手机端看直播的三个细节设置</a></h3>
+            <p>浏览器开启硬件加速、锁定横屏方向、关闭消息提醒，这三步能显著减少中断。另外，建议使用深色界面观看夜场比赛，降低长时间注视屏幕的疲劳感，同时让比分和数据更容易辨认。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="96">👍 赞 96</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn share-btn" data-link="https://www.hoopcast.example/#guide">复制链接</button>
+            </div>
+          </article>
+
+          <article class="article-item" data-cat="player">
+            <div class="article-meta"><span>球员动态</span><span>2026-12-02</span><span>阅读 5 分钟</span></div>
+            <h3><a href="#insights">核心后卫伤愈归来，球队进攻效率回升</a></h3>
+            <p>伤停九场之后，这位控卫复出首战贡献了十一次助攻，只有两次失误。他的回归直接改变了球队的挡拆发起方式，底角射手的出手机会明显增加，近三场球队场均三分命中率提升了三个百分点。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="154">👍 赞 154</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn share-btn" data-link="https://www.hoopcast.example/#insights">复制链接</button>
+            </div>
+          </article>
+
+          <article class="article-item" data-cat="review">
+            <div class="article-meta"><span>赛后复盘</span><span>2026-12-01</span><span>阅读 7 分钟</span></div>
+            <h3><a href="#insights">末节六分钟：一次暂停如何改变防守策略</a></h3>
+            <p>落后八分时，客队教练叫出暂停，把原本的沉退防守改成高位夹击，迫使对手在二十四秒的后半段仓促出手。接下来五分钟里，对手六次出手只命中一次，比赛的节奏就这样被扭转过来。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="112">👍 赞 112</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn share-btn" data-link="https://www.hoopcast.example/#insights">复制链接</button>
+            </div>
+          </article>
+
+          <article class="article-item" data-cat="analysis">
+            <div class="article-meta"><span>赛前分析</span><span>2026-12-01</span><span>阅读 5 分钟</span></div>
+            <h3><a href="#schedule">西部强强对话：三分出手占比背后的取舍</a></h3>
+            <p>主队本赛季三分出手占比接近五成，代价是进攻篮板率下降。客队正好相反，他们用更多的冲抢换取二次机会。两种思路没有绝对优劣，但在比赛最后五分钟，罚球命中率会成为真正的分水岭。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" data-count="87">👍 赞 87</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn share-btn" data-link="https://www.hoopcast.example/#schedule">复制链接</button>
+            </div>
+          </article>
+
+        </div>
+
+        <aside class="sidebar">
+          <div class="panel">
+            <h3>本周热读榜</h3>
+            <ol>
+              <li>东部焦点战前瞻：内线绞杀决定比赛走向</li>
+              <li>免费观赛线路选择与卡顿排查清单</li>
+              <li>核心后卫伤愈归来，球队进攻效率回升</li>
+              <li>末节六分钟：一次暂停如何改变防守策略</li>
+            </ol>
+          </div>
+          <div class="panel">
+            <h3>观赛小贴士</h3>
+            <ul>
+              <li>提前十五分钟测试线路更稳妥</li>
+              <li>卡顿时先降画质再刷新页面</li>
+              <li>使用有线网络或 5G 频段</li>
+              <li>投屏时保持手机屏幕常亮</li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h3>编辑推荐</h3>
+            <p style="font-size:.88rem;color:var(--ink-2);margin:0;">
+              如果你习惯在通勤路上补看比赛，建议优先选择十分钟集锦版回放，重点看末节与加时，
+              再配合技术统计表核对关键球员的数据变化。
+            </p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="news-strip">
+        <h2 id="newsTitle">赛程与信号快讯</h2>
+        <p>每日开赛前更新的三条关键信息，帮助你在最短时间内判断该看哪场、该走哪条线路。</p>
+        <div class="news-grid">
+          <div class="news-item">
+            <strong>晚间双赛叠加</strong>
+            <span>两场比赛间隔不到四十分钟，建议提前准备两条独立线路，切换时无需退出播放器。</span>
+          </div>
+          <div class="news-item">
+            <strong>早场比赛提醒</strong>
+            <span>次日早上八点半开球的比赛，西岸球迷可提前设置提醒，避免因为时差错过分区焦点战。</span>
+          </div>
+          <div class="news-item">
+            <strong>回放上线时间</strong>
+            <span>比赛结束后约两小时，末节完整回放与关键回合集锦同步上线，适合补看遗漏片段。</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于免费观看 NBA 直播的疑问解答</h2>
+        <p>以下问题覆盖了大部分球迷在开赛前遇到的困惑，点击标题即可展开查看。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">
+            <span>nba在线直播免费观看通常需要提前多久准备？</span>
+            <span class="arrow" aria-hidden="true">▲</span>
+          </button>
+          <div class="faq-a">
+            <p>建议在开赛前十五分钟开始准备。先核对赛程时间，再测试主线路能否连续播放三十秒不缓冲，同时准备好备用线路。这样能最大程度避免跳球阶段的画面卡顿与声音不同步问题。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>为什么同一场比赛不同线路的时间会有几秒差异？</span>
+            <span class="arrow" aria-hidden="true">▲</span>
+          </button>
+          <div class="faq-a">
+            <p>不同信号源在转码与分发环节存在延迟，通常在三到十五秒之间。直播画面出现差异属正常现象，不必频繁切换线路，否则容易造成重新缓冲，反而影响整体观赛连贯性。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>手机观看时频繁卡顿该怎么排查？</span>
+            <span class="arrow" aria-hidden="true">▲</span>
+          </button>
+          <div class="faq-a">
+            <p>按顺序排查：先关闭后台自动更新与下载，再切换至 5G 频段的无线网络，然后手动把画质降到 720P。若仍然卡顿，可尝试更换浏览器或更换备用线路，通常能解决九成以上的卡顿问题。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>没有时间看完整场比赛，应该补看哪些片段？</span>
+            <span class="arrow" aria-hidden="true">▲</span>
+          </button>
+          <div class="faq-a">
+            <p>优先看末节最后六分钟、半场结束前两分钟以及加时赛。这三个时间段往往集中了战术调整与关键球处理，配合赛后技术统计表，可以在十分钟内把握整场比赛的脉络。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>观看直播时如何避免被无关弹窗打断？</span>
+            <span class="arrow" aria-hidden="true">▲</span>
+          </button>
+          <div class="faq-a">
+            <p>建议使用浏览器的阅读模式或允许弹窗拦截功能，并把播放页面单独放在一个窗口中。开赛前关闭其他标签页，能减少内存占用，让直播画面保持稳定的帧率与清晰度。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>nba在线直播免费观看</h3>
+        <p>为篮球迷提供赛程整理、直播线路状态提示、赛后回放与战术解读，帮助大家在有限时间里高效看球，不错过每一个关键回合。</p>
+        <p>本页内容围绕观赛方法与赛事信息组织，方便快速定位当天最值得关注的比赛。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#live">今日直播状态</a></li>
+          <li><a href="#guide">免费观赛四步法</a></li>
+          <li><a href="#schedule">本周赛程</a></li>
+          <li><a href="#insights">赛前解读</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <ul>
+          <li><a href="#insights">赛前分析精选</a></li>
+          <li><a href="#insights">球员动态追踪</a></li>
+          <li><a href="#guide">观赛技巧指南</a></li>
+          <li><a href="#insights">赛后复盘记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观赛提醒</h3>
+        <ul>
+          <li>时间均换算为北京时间</li>
+          <li>开赛前十五分钟准备线路</li>
+          <li>卡顿时优先降低画质</li>
+          <li>回放上线约在赛后两小时</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 nba在线直播免费观看 · 观赛信息聚合</span>
+      <span>赛程与比分请以官方公布为准，本页仅作信息整理与观赛参考。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕' : '☰';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('#articleList .article-item');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      items.forEach(function(it){
+        var match = (f === 'all' || it.getAttribute('data-cat') === f);
+        it.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      showToast(shown ? '已筛选出 ' + shown + ' 篇相关内容' : '暂无该主题内容');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(btn.getAttribute('data-count'), 10) + (liked ? 1 : 0);
+      btn.setAttribute('data-count', n);
+      btn.textContent = '👍 赞 ' + n;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入你的收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){ showToast('链接已复制到剪贴板'); })
+        .catch(function(){ showToast('请手动复制页面地址'); });
+      } else {
+        showToast('链接已复制：' + link);
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.hoopcast.example/#website",
+      "url":"https://www.hoopcast.example/",
+      "name":"nba在线直播免费观看",
+      "description":"每日NBA赛程、直播线路状态、赛后回放与战术解析，帮助球迷高效免费观看NBA直播。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"SportsOrganization",
+      "@id":"https://www.hoopcast.example/#brand",
+      "name":"nba在线直播免费观看",
+      "sport":"Basketball",
+      "areaServed":"CN",
+      "url":"https://www.hoopcast.example/"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://www.hoopcast.example/#faq",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"nba在线直播免费观看通常需要提前多久准备？",
+          "acceptedAnswer":{"@type":"Answer","text":"建议在开赛前十五分钟开始准备，核对赛程、测试主线路并准备好备用线路。"}
+        },
+        {
+          "@type":"Question",
+          "name":"为什么同一场比赛不同线路的时间会有几秒差异？",
+          "acceptedAnswer":{"@type":"Answer","text":"不同信号源在转码与分发环节存在延迟，通常在三到十五秒之间，属正常现象。"}
+        },
+        {
+          "@type":"Question",
+          "name":"手机观看时频繁卡顿该怎么排查？",
+          "acceptedAnswer":{"@type":"Answer","text":"关闭后台下载与自动更新，切换5G频段，降低画质到720P，必要时更换浏览器或备用线路。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
